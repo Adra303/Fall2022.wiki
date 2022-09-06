@@ -1,8 +1,10 @@
 Processor Overview
+
 The power of any computer can be determined by the processor (CPU). The CPU works with other chips on the motherboard to complete commands and calculations, as well as organize input and output. 
 Based on this reading, I have gathered that the CPU is one of the most important parts of a computer. I believe that the reading explains CPUs in enough detail to understand what and are, but not too much detail to confuse you. 
 
 Processor Basics
+
 Processers are measured in gigahertz. A bus is an electronic line that moves ones and zeros around. The more bus lanes, the faster the computer is. They can travel internally or externally. The arithmetic logic unit (ALU) does the computer's calculations. 
 I like how a bus is exactly what you would expect it to be, a mode of transportation. The “DEAR MOM” example makes this very easy to understand. 
 
