@@ -18,7 +18,7 @@ This makes sense when I am reading it, but I don’t think I would be able to ex
 
 Monitoring Memory Usage In Windows
 
-	Performance utility is the way that Windows monitors memory usage. Ctrl Alt Delete will open the task manager. If you select the performance tab, graphs demonstrating the usage of memory and the CPU will be displayed. Windows 10 and 8 are different and separate memory and CPU. Hovering your mouse from left to right in the memory tab will show in use, modified, standby, and free. 
+Performance utility is the way that Windows monitors memory usage. Ctrl Alt Delete will open the task manager. If you select the performance tab, graphs demonstrating the usage of memory and the CPU will be displayed. Windows 10 and 8 are different and separate memory and CPU. Hovering your mouse from left to right in the memory tab will show in use, modified, standby, and free. 
 
 I understood all aspects of this section. It lists step-by-step instructions walking you through how to access the memory uses. This is an easy, beginner-friendly way of explaining this. 
 
