@@ -12,9 +12,9 @@ At first, I thought hard drives were the same/similar to flash drives. I learned
 
 SSD Overview
 
-	Solid State Drive storage devices do not have hard drives. They instead use DRAM or nonvolatile flash memory. They can be found internally or externally. They solve most of the problems that hard drives cause. SSD will erase and move data when the write amplification is exceeded. Wear leveling uses all of the memory blocks to write/erase data. A 1 bit means that there is data, and a 0 bit means there is not. SSDs use SLC (single-level memory cell (lasts longer)) and MLCs (multi-level memory cell (Cheaper)). SSDs can come as hybrids, making them both mechanical like a hard drive, and have flash technology. Flash cache modules need software to control data usage. 
+Solid State Drive storage devices do not have hard drives. They instead use DRAM or nonvolatile flash memory. They can be found internally or externally. They solve most of the problems that hard drives cause. SSD will erase and move data when the write amplification is exceeded. Wear leveling uses all of the memory blocks to write/erase data. A 1 bit means that there is data, and a 0 bit means there is not. SSDs use SLC (single-level memory cell (lasts longer)) and MLCs (multi-level memory cell (Cheaper)). SSDs can come as hybrids, making them both mechanical like a hard drive, and have flash technology. Flash cache modules need software to control data usage. 
 
-	This section was full of a lot of technical information. I was able to follow it for the most part, but I did have to read a few sentences twice. This is a very informational section that I would recommend to others interested in knowing more about SSDs. 
+This section was full of a lot of technical information. I was able to follow it for the most part, but I did have to read a few sentences twice. This is a very informational section that I would recommend to others interested in knowing more about SSDs. 
 
 Hard Drive Interfaces Overview
 
